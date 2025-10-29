@@ -18,6 +18,10 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "statusBar": {
+        "hidden": false,
+        "translucent": false
+      },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
