@@ -1,50 +1,62 @@
-# Welcome to your Expo app 👋
+# App Rota Mapa Google
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 🗺️ Descrição
 
-## Get started
+O **App Rota Mapa Google** é um aplicativo desenvolvido com **React Native** e **Expo** que demonstra o uso combinado de **OpenStreetMap (OSM)** e **Google Maps**, **sem utilizar nenhuma API paga**.  
+O objetivo é explorar recursos de geolocalização, marcação de pontos e traçado de rotas de forma gratuita e didática.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🚀 Funcionalidades
 
-2. Start the app
+- 📍 Exibe a **localização atual do usuário**.
+- 🏙️ Mostra **pontos turísticos e cidades** de Minas Gerais no mapa.
+- 💬 Ao tocar em um marcador, é exibido um **popup interativo** com botão de navegação.
+- 🧭 Ao clicar, o app abre o **Google Maps dentro do próprio aplicativo** usando **WebView**, traçando a rota até o destino.
+- 🌍 Usa o **OpenStreetMap (OSM)** como camada de mapa sem necessidade de chave de API.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🧩 Tecnologias Utilizadas
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [Expo](https://expo.dev/)
+- [React Native](https://reactnative.dev/)
+- [react-native-maps](https://github.com/react-native-maps/react-native-maps)
+- [expo-location](https://docs.expo.dev/versions/latest/sdk/location/)
+- [react-native-webview](https://github.com/react-native-webview/react-native-webview)
+- [OpenStreetMap](https://www.openstreetmap.org/)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 📱 Estrutura Básica do Projeto
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app-rota-mapa-google/
+├── assets/
+│   ├── images/
+│   └── screenshots/
+├── App.tsx
+├── components/
+│   └── MapScreen.tsx
+├── package.json
+└── app.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🧠 Observações Importantes
 
-To learn more about developing your project with Expo, look at the following resources:
+- O app **não requer chaves de API**.
+- O **OpenStreetMap** é utilizado como mapa base, seguindo a política de uso público.
+- A navegação ocorre **internamente via WebView**, sem redirecionar o usuário para fora do app.
+- Compatível com **Android e iOS**.
+- A barra de status permanece **visível**, mantendo o layout natural do sistema.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
 
-Join our community of developers creating universal apps.
+## 🧑‍💻 Autor
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Emmanuel Martins**  
+Desenvolvedor focado em soluções mobile. 
+📧 Contato: [emmanuelbento6@gmail.com]
